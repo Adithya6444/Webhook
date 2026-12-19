@@ -1,2 +1,2 @@
 print("Adi")
-print("Arun maddagood")
+print("Arun madda guood")
